@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bind</title>
+</head>
+<body>
+    <div>
+    <input type="text" placeholder="请输入内容" id="txtUser"/>
+    <input type="button" value='点击添加' onclick='addcity()'>
+    </div>
+    <ul id="city">
+
+    </ul>
+    <script type="text/javascript">
+        function addcity(){
+            var tag = document.getElementById('txtUser') ;
+            if (tag.value.length>0) {
+                var li = document.createElement('li');
+                li.innerText=tag.value;
+                //绑定关系
+                var data = document.getElementById('city');
+                data.appendChild(li);
+                tag.value='';
+            }
+            else {
+                alert('输入不能为空');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>数字</th>
+                <th>姓名</th>
+                <th>性别</th>
+            </tr>
+        </thead>
+        <tbody id="useinput">
+            
+        </tbody>
+    </table>
+    
+    <script type="text/javascript">
+        //信息数组
+        infolist = [
+            {id:1,name:"'郭志'",sex:"女",nj:'hgj'},
+            {id:2,name:"'郭志'",sex:"女"},
+            {id:3,name:"'郭志'",sex:"女"},
+        ];
+        //遍历信息数组
+        for (var i in infolist) {
+            var dic = infolist[i];
+            //创建tr标签
+            var tr = document.createElement("tr");
+            //创建useinput和tr的关系
+            var text = document.getElementById("useinput");
+            //text.appendChild(tr);
+            for (var data in dic){
+                //获取值
+                var info = dic[data];
+                console.log(info);
+                // 创建td标签并写入内容
+                var td = document.createElement('td');
+                td.innerText = info;
+                //建立useinput和tr标签的联系
+                tr.appendChild(td);
+                console.log(tr);
+                text.appendChild(tr);
+            }
+        }
+            
+            
+    
+    </script>
+</body>
+</body>
+</html>

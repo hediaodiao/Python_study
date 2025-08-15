@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="city">
+       
+    </ul>
+    
+    <script type="text/javascript">
+        //城市数组类型
+        citylist = ['上海','北京','深圳','广州','长沙',''];
+        //遍历城市数组
+        for (var i in citylist){
+            //获取对应城市字符
+            var text = citylist[i];
+            // 创建li标签并写入内容
+            var li = document.createElement('li');
+            li.innerText = text;
+            
+            //建立city和li标签的联系
+            var getcity = document.getElementById('city');
+            getcity.appendChild(li)
+        }
+            
+            
+    
+    </script>
+</body>
+</body>
+</html>

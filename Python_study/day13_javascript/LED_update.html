@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="txt">广告招租</div>
+    <script type="text/javascript">
+        //创建函数
+        function show() {
+            //找到目标标签
+            var text = document.getElementById('txt');
+            //获取目标标签中的内容
+            var data = text.innerText;
+            //生成新字符串
+            var firststring = data[0];
+            var otherstring = data.substring(1,data.length);
+            var newstring = otherstring + firststring ;
+            //建立ID=1和展示字符串的关系  
+            text.innerText = newstring;
+        }
+        //间隔一定时间执行对应函数
+        setInterval(show,1000);
+    </script>
+</body>
+</html>
