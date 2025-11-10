@@ -1,0 +1,41 @@
+# Flask后端依赖
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Cors==4.0.0
+Flask-RESTful==0.3.10
+Flask-JWT-Extended==4.6.0
+Flask-Migrate==4.0.5
+Flask-WTF==1.2.1
+
+# 数据库依赖
+mysql-connector-python==8.2.0
+pymysql==1.1.0
+
+# 数据处理依赖
+pandas==2.2.0
+numpy==1.26.3
+openpyxl==3.1.2  # Excel文件处理
+xlrd==2.0.1      # Excel文件读取
+xlsxwriter==3.2.0  # Excel文件写入
+
+# 爬虫依赖
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==5.1.0      # XML解析器，提升BeautifulSoup性能
+urllib3==2.2.0   # HTTP客户端库
+
+# 定时任务
+APScheduler==3.10.4
+
+# 日志处理
+python-dotenv==1.0.1
+python-json-logger==2.0.7
+
+# 安全相关
+passlib==1.7.4   # 密码哈希库
+pyjwt==2.8.0     # JWT实现
+
+# 其他工具
+validators==0.22.0
+python-dateutil==2.8.2
+typing_extensions==4.9.0
